@@ -1,9 +1,11 @@
 #include <iostream>
 using namespace std;
 int main (){
-    cout << "Korgalzhyn" << endl;
-    cout << 100 << endl;
-    cout << 12.12 << "\n";
-    cout << 100;
+    cout << "Astana" << endl;
+    cout << 200 << endl;
+    cout << 10000 << "\n";
+    cout << 9;
+    cout << 99;
+    cout << "Almaty";
     return 0;
 }
